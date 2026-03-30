@@ -1,0 +1,26 @@
+{
+  "name": "my-chat-gpt",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farazrawala/my-chat-gpt.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/farazrawala/my-chat-gpt/issues"
+  },
+  "homepage": "https://github.com/farazrawala/my-chat-gpt#readme",
+  "dependencies": {
+    "@tavily/core": "^0.7.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "groq-sdk": "^1.1.2",
+    "node-cache": "^5.1.2"
+  }
+}
